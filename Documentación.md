@@ -5,3 +5,7 @@
 ###Entrega 2  
 
 [DER](https://github.com/Smart-Fox/CouchInn/blob/entregas-documentacion/Dise%C3%B1o%20de%20datos.docx) - [Pila de producto](https://www.pivotaltracker.com/n/projects/1571417)
+
+###Entrega 3  
+
+[PGP](https://github.com/Smart-Fox/CouchInn/blob/entregas-documentacion/PGP-2016.doc.docx)
