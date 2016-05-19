@@ -9,3 +9,7 @@
 ###Entrega 3  
 
 [PGP](https://github.com/Smart-Fox/CouchInn/blob/entregas-documentacion/PGP-2016.doc.docx)
+
+###Entrega 4  
+
+[Riesgos](https://github.com/Smart-Fox/CouchInn/blob/entregas-documentacion/Riesgos.doc.docx) - [Diseño de Interfaces](https://github.com/Smart-Fox/CouchInn/blob/entregas-documentacion/Dise%C3%B1o%20de%20Interfaces.doc.docx)
